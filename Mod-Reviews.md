@@ -8,4 +8,4 @@ Paladins Of Anarchy's Mod Review
 
 <a href="http://www.youtube.com/watch?v=yDiHTj_jGwA
 " target="_blank"><img src="http://img.youtube.com/vi/yDiHTj_jGwA/0.jpg" 
-alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
+alt="IMAGE ALT TEXT HERE" width="420" height="315" border="10" /></a>
