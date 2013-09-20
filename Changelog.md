@@ -1,4 +1,4 @@
-### ALPHA 4.0
+### Alpha 4.0
 * Updated for 1.6.2
 * rewritten for minecraft forge
 * added sounds for turtle
