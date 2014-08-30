@@ -4,7 +4,7 @@ This Update Took So Long Because He (TheGeekyGuy101/Ry_dog101) Had A Problem Wit
 i hope you enjoy and make sure to tell your friends Posted Image
 Best quote yet ( Yes, yes they are. ♫cRaZy♫ - BecBroJack )
 
-![TMNT](https://dl.dropboxusercontent.com/u/88642559/Turtle%20mod/TMNT.jpg)
+![TMNT](http://i.imgur.com/3qcIi7B.png)
 
 ### [Turtle Descriptions](https://github.com/TurtleMod/TurtleMod/wiki/Turtles-Descriptions)
 
