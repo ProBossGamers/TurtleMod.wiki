@@ -1,28 +1,48 @@
-### You Will Need Minecraft Forge 9.10.0.843 or higher
+### You Will Need Minecraft Forge 13.20.0.2296 or higher
 
 ### Windows Install
-1. Download Minecraft Forge 9.10.0.843 installer or higher
+1. Download Minecraft Forge 13.20.0.2296 installer or higher
 
-2. Download DeathJusty's Crazy Turtle Mod
+2. Download The Crazy Turtle Mod
 
-3. Have your minecraft launcher download 1.6.2
+3. Have your Minecraft launcher download 1.11.2
 
-4. run the minecraft forge installer
+4. Run the Minecraft forge installer
 
-5. open up your start menu
+5. Open up your start menu
 
-6. search up %appdata%
+6. Search for "%appdata%"
 
-7. click enter
+7. Click enter
 
-8. open up .minecraft
+8. Open up ".minecraft"
 
-9. create a mods folder
+9. Create a mods folder if one does not already exists.
 
-10. put TurtleMod.jar in to the mos folder
+10. Put TurtleMod.jar in to the "mods" folder
 
-11. run minecraft under the forge instance
+11. Run Minecraft under the Forge instance
 
 12. Done!
 
-### Mac coming soon
+### Mac Install
+
+1. Download Minecraft Forge 13.20.0.2296 installer or higher
+
+2. Download The Crazy Turtle Mod
+
+3. Have your Minecraft launcher download 1.11.2
+
+4. Run the Minecraft forge installer
+
+5. Click "Go" on the OS X menu bar and then click "Go to Folder."
+
+6. Type ~/Library/Application Support/minecraft
+
+7. Click go
+
+8. Open the "Mods" folder, and drag the mod you downloaded into it.
+
+9. Run Minecraft under the Forge instance
+
+10. Done
