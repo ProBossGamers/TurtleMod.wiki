@@ -15,7 +15,7 @@ It drops Turtle Shell.
 ### Hello Guy
 The Hello Guy likes to sing hello with his buddy's.
 He runs from the Mine Turtles.
-He currently drops Nothing.
+The Hello Guy currently drops nothing.
 
 ### Leonardo
 He is the leader of the Teenage Mutant Ninja Turtles.
