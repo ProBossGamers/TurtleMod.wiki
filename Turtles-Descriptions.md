@@ -1,6 +1,6 @@
 ### Turtle
 This is a simple turtle that just does his thing.
-Currently drops turtle leather and a shell.
+It currently drops turtle leather and a shell.
 
 ### Zombie Turtle
 This a turtle that was attacked by zombies when he was out on his daily stroll.
