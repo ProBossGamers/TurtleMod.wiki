@@ -9,7 +9,7 @@ there is currently no cure. He burns in the sun and drops turtle leather and a s
 ### Mine Turtle
 This Turtle was made in a pet store.
 Attacks Hello Guy
-One day an employee named tom shouted drunk science and drank a cold one, before anyone could question his strange behavior, he crated the first turtle bomb, now known as The Mine Turtle.
+One day an employee named tom shouted drunk science and drank a cold one, before anyone could question his strange behavior, he created the first turtle bomb, now known as The Mine Turtle.
 It drops Turtle Shell.
 
 ### Hello Guy
