@@ -1,35 +1,34 @@
 ### Turtle
-This is a simple turtle that just does his thing
-Drops turtle leather and a shell
+This is a simple turtle that just does his thing.
+Currently drops turtle leather and a shell.
 
 ### Zombie Turtle
 This a turtle that was attacked by zombies when he was out on his daily stroll.
-there is currently no cure. burns in the sun.
-Drops turtle leather and a shell.
+there is currently no cure. He burns in the sun and drops turtle leather and a shell.
 
 ### Mine Turtle
 This Turtle was made in a pet store.
 Attacks Hello Guy
-One day an employee named tom shouted drunk science and drank a cold one, before anyone could qeustion his strange behaviour, he crated the first turtle bomb, now known as The Mine Turtle.
-Drops Turtle Shell.
+One day an employee named tom shouted drunk science and drank a cold one, before anyone could question his strange behavior, he crated the first turtle bomb, now known as The Mine Turtle.
+It drops Turtle Shell.
 
 ### Hello Guy
 The Hello Guy likes to sing hello with his buddy's.
-Runs form Mine Turtle.
-Drops Nothing.
+He runs from the Mine Turtles.
+He currently drops Nothing.
 
 ### Leonardo
-Leader of the Teenage Mutant Ninja Turtles
-Drops Nothing
+He is the leader of the Teenage Mutant Ninja Turtles.
+Leonardo currently drops nothing.
 
 ### Raphael
-Tough Guy of the Teenage Mutant Ninja Turtles
-Drops Nothing
+He is the tough guy of the Teenage Mutant Ninja Turtles.
+Raphael currently drops nothing. 
 
 ### Donatello
-Handy Man of the Teenage Mutant Ninja Turtles
-Drops Nothing
+He is the handy man of the Teenage Mutant Ninja Turtles.
+Donatello currently drops nothing.
 
 ### Michelangelo
-Party Dude of the Teenage Mutant Ninja Turtles
-Drops Nothing
+He is the party dude of the Teenage Mutant Ninja Turtles.
+Michelangelo currently drops nothing.
