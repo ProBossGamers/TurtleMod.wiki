@@ -4,7 +4,7 @@ It currently drops turtle leather and a shell.
 
 ### Zombie Turtle
 This a turtle that was attacked by zombies when he was out on his daily stroll.
-There is currently no known cure. He burns in the sun like all the zombies. He drops turtle leather and a shell.
+Through the mystical properties of a golden apple, he can be returned to his normal form. He burns in the sun like all the zombies. He drops turtle leather and a shell.
 
 ### Mine Turtle
 This Turtle was made in a pet store.
