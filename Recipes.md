@@ -1,19 +1,19 @@
 ### Helmet
 
-![Helmet](http://imgur.com/73Uvr5o)
+![Helmet](http://i.imgur.com/t4v3fgu.png)
 
 ### Chestplate
-![Chestplate](http://imgur.com/9TyiCTr)
+![Chestplate](http://imgur.com/9TyiCTr.png)
 
 ### Leggings
-![Leggings](http://imgur.com/t4v3fgu)
+![Leggings](http://imgur.com/t4v3fgu.png)
 
 ### Boots
-![Boots](http://imgur.com/9NgEMeh)
+![Boots](http://imgur.com/9NgEMeh.png)
 
 ### Cream Quartz Piece
-![Cream Quartz Piece](http://imgur.com/LmYqvq9)
+![Cream Quartz Piece](http://imgur.com/LmYqvq9.png)
 
 ### Cream Quartz Block
-![Cream Quartz Block](http://imgur.com/HeuhFa7)
+![Cream Quartz Block](http://imgur.com/HeuhFa7.png)
 
