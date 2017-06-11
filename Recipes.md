@@ -1,11 +1,19 @@
 ### Helmet
-![Helmet](https://dl.dropboxusercontent.com/u/88642559/Turtle%20mod/helmet.png)
+
+![Helmet](http://imgur.com/73Uvr5o)
 
 ### Chestplate
-![Chestplate](https://dl.dropboxusercontent.com/u/88642559/Turtle%20mod/chest.png)
+![Chestplate](http://imgur.com/9TyiCTr)
 
 ### Leggings
-![Leggings](https://dl.dropboxusercontent.com/u/88642559/Turtle%20mod/leggings.png)
+![Leggings](http://imgur.com/t4v3fgu)
 
 ### Boots
-![Boots](https://dl.dropboxusercontent.com/u/88642559/Turtle%20mod/boots.png)
+![Boots](http://imgur.com/9NgEMeh)
+
+### Cream Quartz Piece
+![Cream Quartz Piece](http://imgur.com/LmYqvq9)
+
+### Cream Quartz Block
+![Cream Quartz Block](http://imgur.com/HeuhFa7)
+
