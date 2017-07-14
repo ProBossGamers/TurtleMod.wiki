@@ -12,6 +12,22 @@ The Mine Turtle attacks Hello Guy.
 One day an employee named Tom shouted drunk science and drank a cold one. Before anyone could question his strange behavior, he created the first turtle bomb. Today this turtle is now known as The Mine Turtle.
 It drops a turtle shell.
 
+### Arctic Turtle 
+The Arctic turtle is hostile, spawns during the day in snow biomes, leaves a snow trail, maybe shoots a couple of snow balls now and then. 
+
+### Nether Turtle
+The Nether turtle leaves a trail of fire behind them and spawns in the Nether naturally. It burns with the light of ten stars. 
+
+### Skeleton Turtle
+In a lab, skeleton DNA was mixed with Turtle DNA thus creating the Skeleton Turtle. 
+
+### Wither Skeleton Turtle
+In a lab, skeleton DNA was mixed with Turtle DNA thus creating the Wither Skeleton Turtle. Likes its normal counterpart it is immune to fire. 
+
+### Dubstep Turtle
+This turtle loves to party and have fun. His music collection is missing, unfortunately. 
+
+
 ### Hello Guy
 The Hello Guy likes to sing hello with his buddies.
 He runs from the Mine Turtles.
@@ -32,3 +48,6 @@ Donatello currently drops nothing.
 ### Michelangelo
 He is the party dude of the Teenage Mutant Ninja Turtles.
 Michelangelo currently drops nothing.
+
+### Foot Ninja
+These subordinates of the shredder attack anyone they see as a threat. 
