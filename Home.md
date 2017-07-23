@@ -1,7 +1,7 @@
-# DeathJusty's Crazy Turtle Mod
-Heres What You Have Been Waiting For. The Turtle Mod Update 4.0 for Minecraft 1.6.2.
-This Update Took So Long Because He (TheGeekyGuy101/Ry_dog101) Had A Problem With The Code.
-i hope you enjoy and make sure to tell your friends Posted Image
+# The Crazy Turtle Mod
+Heres What You Have Been Waiting For. The Turtle Mod Update 5.0 for Minecraft 1.11.2.
+This update took so long because the original programmer left(Rydog).  
+I hope you enjoy and make sure to tell your friends Posted Image
 Best quote yet ( Yes, yes they are. ♫cRaZy♫ - BecBroJack )
 
 ![TMNT](http://i.imgur.com/3qcIi7B.png)
@@ -22,5 +22,5 @@ Best quote yet ( Yes, yes they are. ♫cRaZy♫ - BecBroJack )
 
 ### [Old Downloads](https://github.com/TurtleMod/TurtleMod/wiki/Old-Downloads)
 
-### If you do find any bugs or problems please post them in the issues section on github
+### If you do find any bugs or problems please post them in the issues section on GitHub
 ### [https://github.com/TurtleMod/TurtleMod/issues](https://github.com/TurtleMod/TurtleMod/issues)
