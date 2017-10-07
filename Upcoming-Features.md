@@ -10,6 +10,6 @@
 * Foot ninjas(Done)
 * Randomly spawned foot ninja base
 * A sewer TMNT base that spawns like a strong hold
-* Better sound handling
+* Better sound handling(Done)
 * Mineturtle sounds
 * and much much more
